@@ -1,0 +1,6 @@
+{
+  "name": "TodaMascota - Red Social & Memorial de Mascotas",
+  "description": "Plataforma social integral para honrar, recordar y celebrar a nuestras mascotas con feed comunitario, perfiles biográficos, álbumes de recuerdos y homenajes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
